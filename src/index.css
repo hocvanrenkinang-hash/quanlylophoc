@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Times New Roman", Times, serif;
+}
+
+.report-container {
+  font-family: var(--font-serif);
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm;
+  background-color: white !important;
+  color: black !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Fix for oklch color parsing in html2canvas (Tailwind v4) */
+.report-container .bg-slate-50 { background-color: #f8fafc !important; }
+.report-container .bg-emerald-50 { background-color: #ecfdf5 !important; }
+.report-container .bg-red-50 { background-color: #fef2f2 !important; }
+.report-container .bg-slate-100 { background-color: #f1f5f9 !important; }
+.report-container .text-emerald-600 { color: #059669 !important; }
+.report-container .text-emerald-700 { color: #047857 !important; }
+.report-container .text-red-600 { color: #dc2626 !important; }
+.report-container .border-black { border-color: #000000 !important; }
+.report-container .border-slate-100 { border-color: #f1f5f9 !important; }
+.report-container .border-slate-200 { border-color: #e2e8f0 !important; }
+.report-container .border-slate-300 { border-color: #cbd5e1 !important; }
+.report-container .text-slate-400 { color: #94a3b8 !important; }
+.report-container .text-slate-500 { color: #64748b !important; }
+.report-container .text-slate-700 { color: #334155 !important; }
+
+.report-title {
+  font-size: 24pt;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
